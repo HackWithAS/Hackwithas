@@ -2,6 +2,8 @@
 
 **B.Tech CSE student (2024–2028) · Cybersecurity & Frontend Development**
 
+<img src="https://komarev.com/ghpvc/?username=Hackwithas&color=0d6efd&style=flat-square&label=Profile+Views" alt="Profile Views" />
+
 [Portfolio](https://hackwithas.in/) · [LinkedIn](https://www.linkedin.com/in/hackwithas/) · [Email](mailto:ayushssharmaa@gmail.com)
 
 I study Computer Science and Engineering at **Invertis University, Bareilly**. I'm interested in cybersecurity, responsive web development and building useful software. I am currently seeking on-site internship opportunities in **Gurugram**, particularly in frontend/web development or cybersecurity trainee roles. I am also learning SQL and Excel for data analytics.
@@ -28,6 +30,19 @@ I study Computer Science and Engineering at **Invertis University, Bareilly**. I
 - **Ethical Hacking** — 8-week virtual internship, 2026
 - **AI & Machine Learning** — 10-week virtual internship, 2026
 - **Smart Street Light IIoT** — academic team project
+
+## GitHub Overview
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Hackwithas&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=0d6efd&icon_color=0d6efd&text_color=333333&count_private=true" width="48%" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hackwithas&layout=compact&theme=default&hide_border=true&bg_color=ffffff&title_color=0d6efd&text_color=333333&langs_count=8" width="40%" alt="Top languages" />
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=Hackwithas&theme=default&hide_border=true&background=ffffff&ring=0d6efd&fire=fd7e14&currStreakLabel=0d6efd" width="88%" alt="Streak graph" />
+
+</div>
 
 ## Current focus
 
