@@ -13,8 +13,10 @@ I study Computer Science and Engineering at **Invertis University, Bareilly**. I
 | Project | What it does | Explore |
 | --- | --- | --- |
 | **PS Construction Gurugram** | Responsive website for my family's construction business, with service pages, a project enquiry flow and separate team dashboard entry points. | [Repository](https://github.com/HackWithAS/PS-CONSTRUCTION) · [Live site](https://psconstructiongurugram.vercel.app/) |
-| **31AI** | Web assistant project with local answer paths for everyday writing, summaries and beginner-friendly explanations. | [Repository](https://github.com/HackWithAS/31AI) · [Live site](https://31ai.vercel.app/) |
-| **CUNNACT** | Web and Android messaging project with message requests, responsive chat, opt-in offline reading and Low Data mode. Further messaging and notification reliability work is in development. | [Public demo](https://cunnact.vercel.app/) |
+| **31AI** | Web assistant project with local answer paths for everyday writing, summaries and beginner-friendly explanations. | [Live site](https://31ai.vercel.app/) · Private source |
+| **CUNNACT** | Web and Android messaging project with message requests, responsive chat, automatic recent-text offline reading and pending direct-text sending on eligible Android devices, plus Low Data mode. Broader device/network reliability testing is ongoing. | [Public demo](https://cunnact.vercel.app/) |
+| **RetailPulse** | AI-assisted SQL/Python analytics learning project with a reproducible synthetic retail dataset, revenue and inventory metrics, and an offline dashboard. | [Public repository](https://github.com/HackWithAS/RetailPulse) |
+| **SentinelLog Lab** | AI-assisted defensive cybersecurity learning lab for offline synthetic login-event triage and explainable alerts. Not a production SIEM. | [Public repository](https://github.com/HackWithAS/SentinelLog-Lab) |
 | **HackWithAS Portfolio** | Responsive personal portfolio for my work, education, credentials and contact information. | [Repository](https://github.com/HackWithAS/HACKWITHAS.IN) · [Website](https://hackwithas.in/) |
 
 ## Technical skills
