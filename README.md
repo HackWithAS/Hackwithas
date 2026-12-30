@@ -1,28 +1,34 @@
 # Ayush Sharma | HackWithAS
 
-**B.Tech CSE student (2024–2028) · Cybersecurity & Frontend Development**
+**B.Tech CSE (2024–2028) | Aspiring SOC Analyst | Secure Web Development**
 
 <img src="https://komarev.com/ghpvc/?username=Hackwithas&color=0d6efd&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 [Portfolio](https://hackwithas.in/) · [LinkedIn](https://www.linkedin.com/in/hackwithas/) · [Email](mailto:ayushssharmaa@gmail.com)
 
-I study Computer Science and Engineering at **Invertis University, Bareilly**. I'm interested in cybersecurity, responsive web development and building useful software. I am currently seeking on-site internship opportunities in **Gurugram**, particularly in frontend/web development or cybersecurity trainee roles. I am also learning SQL and Excel for data analytics.
+I'm studying Computer Science and Engineering at **Invertis University, Bareilly**. My primary goal is a cybersecurity or SOC analyst internship in **Gurugram**. I am building a foundation in networking, Linux, Python, log analysis and secure web development through coursework and practical projects. I am also open to on-site frontend and technology trainee roles.
 
 ## Selected projects
 
+Defensive cybersecurity and analytics projects use synthetic data; the applications below are practical builds, not claims of professional SOC experience.
+
 | Project | What it does | Explore |
 | --- | --- | --- |
+| **SentinelLog Lab** | AI-assisted defensive cybersecurity learning lab for offline synthetic login-event triage and explainable alerts. Not a production SIEM. | Private source · learning project |
+| **RetailPulse** | AI-assisted SQL/Python analytics learning project with a reproducible synthetic retail dataset, revenue and inventory metrics, and an offline dashboard. | Private source · learning project |
+| **CUNNACT** | Web and Android messaging project with message requests, responsive chat, automatic recent-text offline reading and pending direct-text sending on eligible Android devices, plus Low Data mode. Broader device/network reliability testing is ongoing. | [Public demo](https://cunnact.vercel.app/) |
+| **31AI** | Web assistant project with local answer paths for everyday writing, summaries and beginner-friendly explanations. | [Live site](https://31ai.vercel.app/) · Private source |
+| **RailSplit** | Same-train split-ticket planning demo using reference timetables and manually checked seat and fare information to compare contiguous travel legs. No live seat feed, automatic booking or seat guarantees. | [Public planner](https://railsplit-hackwithas.coyporpoise128.chatgpt.site) · Private source |
 | **PS Construction Gurugram** | Responsive website for my family's construction business, with service pages, a project enquiry flow and separate team dashboard entry points. | [Repository](https://github.com/HackWithAS/PS-CONSTRUCTION) · [Live site](https://psconstructiongurugram.vercel.app/) |
-| **31AI** | Web assistant project with local answer paths for everyday writing, summaries and beginner-friendly explanations. | [Repository](https://github.com/HackWithAS/31AI) · [Live site](https://31ai.vercel.app/) |
-| **CUNNACT** | Web and Android messaging project with message requests, responsive chat, opt-in offline reading and Low Data mode. Further messaging and notification reliability work is in development. | [Public demo](https://cunnact.vercel.app/) |
 | **HackWithAS Portfolio** | Responsive personal portfolio for my work, education, credentials and contact information. | [Repository](https://github.com/HackWithAS/HACKWITHAS.IN) · [Website](https://hackwithas.in/) |
 
-## Technical skills
+## Technical foundations
 
 - **Web:** HTML, CSS, JavaScript, responsive design
 - **Programming:** C, Python and Java fundamentals
 - **Tools:** Git, GitHub, VS Code
-- **Learning:** networking and cybersecurity fundamentals, secure coding, SQL and Excel
+- **Cybersecurity learning:** networking, Linux, authentication logs, safe lab practice and secure coding
+- **Data learning:** SQL, Excel, synthetic datasets and basic reporting
 
 ## Education & training
 
@@ -46,8 +52,8 @@ I study Computer Science and Engineering at **Invertis University, Bareilly**. I
 
 ## Current focus
 
-- Building and maintaining practical web applications, including AI-assisted development, testing and deployment.
-- Practising ethical hacking in authorized lab and training environments.
-- Strengthening programming, database and security fundamentals.
+- Practising defensive log triage: identify an observation, examine evidence, consider false positives, and document next steps.
+- Building practical web applications with AI-assisted development, testing and deployment; distinguishing draft changes from verified releases.
+- Strengthening networking, Linux, programming and database fundamentals in authorized learning environments.
 
 Open to internship and junior trainee opportunities. Explore my pinned repositories or connect on [LinkedIn](https://www.linkedin.com/in/hackwithas/).
